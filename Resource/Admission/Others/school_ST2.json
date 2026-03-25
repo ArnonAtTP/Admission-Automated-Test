@@ -1,0 +1,2917 @@
+[
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "มะเร็ต",
+        "School": "การกุศลวัดละไม"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "มะขามเตี้ย",
+        "School": "กีฬาเทศบาลนครสุราษฎร์ธานี"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "ควนสุบรรณ",
+        "School": "ควนสุบรรณ"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "ท่าขนอน",
+        "School": "คีรีรัฐนิคม"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "นาสาร",
+        "School": "จงฮั้ว"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "มะขามเตี้ย",
+        "School": "จอย"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "บ้านเสด็จ",
+        "School": "จิตประชาราษฎร์"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "พังกาญจน์",
+        "School": "ชุมชนบ้านช่องม้าเหลียว"
+    },
+    {
+        "District": "เกาะพะงัน",
+        "SubDistrict": "บ้านใต้",
+        "School": "ชุมชนบ้านใต้"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ดอนสัก",
+        "School": "ชุมชนบ้านนางกำ"
+    },
+    {
+        "District": "ท่าฉาง",
+        "SubDistrict": "ท่าฉาง",
+        "School": "ชุมชนวัดจันทาราม"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "ต้นยวน",
+        "School": "ชุมชนวัดปากตรัง"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ดอนสัก",
+        "School": "ชุมชนวัดสุทธิชลาราม"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "วัดประดู่",
+        "School": "ชุมชนวัดสุนทรนิวาส"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "อ่างทอง",
+        "School": "เซนต์โยเซฟเกาะสมุย"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ท่าข้าม",
+        "School": "ดรุโณทัยพุนพิน"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ท่าทองใหม่",
+        "School": "ดารุสสลามวิทยา"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "ประสงค์",
+        "School": "ตชด. ราษฎร์พิทักษ์"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "ท่าชนะ",
+        "School": "ตลาดหนองหวาย"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "มะขามเตี้ย",
+        "School": "ตวงวิชช์พัฒนา"
+    },
+    {
+        "District": "บ้านตาขุน",
+        "SubDistrict": "เขาวง",
+        "School": "ตาขุน"
+    },
+    {
+        "District": "บ้านนาเดิม",
+        "SubDistrict": "ทรัพย์ทวี",
+        "School": "ทรัพย์ทวี"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "ตลาด",
+        "School": "เทพมิตรศึกษา"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "บางกุ้ง",
+        "School": "เทศบาล 1 (แตงอ่อนเผดิมวิทยา)"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "กะแดะ",
+        "School": "เทศบาล 1 (บ้านไร่หลวง)"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ช้างขวา",
+        "School": "เทศบาล 1 (บ้านสะพานกฐิน)"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "นาสาร",
+        "School": "เทศบาล 1 (ห้วยมุด)"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "วัดประดู่",
+        "School": "เทศบาล 1 วัดประดู่ (เสงี่ยม พัฒนมาก)"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "มะเร็ต",
+        "School": "เทศบาล 1 วัดละไม"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "นาสาร",
+        "School": "เทศบาล 2 (บ้านอู่มาด)"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "วัดประดู่",
+        "School": "เทศบาล 2 บ้านบางชุมโถ"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "ตลิ่งงาม",
+        "School": "เทศบาล 2 วัดสระเกศ"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "ตลาด",
+        "School": "เทศบาล 3 (ตลาดล่าง)"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "นาสาร",
+        "School": "เทศบาล 3 (บ้านคลองหา-นาเตรียะ)"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "ลิปะน้อย",
+        "School": "เทศบาล 3 วัดสมุทราราม"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "นาสาร",
+        "School": "เทศบาล 4 (บ้านทุ่งนาเกรียน)"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "ตลาด",
+        "School": "เทศบาล 4 (วัดโพธาวาส)"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "ตลิ่งงาม",
+        "School": "เทศบาล 4 วัดคีรีมาส"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "นาสาร",
+        "School": "เทศบาล 5 (วสุนทราภิวัฒก์)"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "ตลาด",
+        "School": "เทศบาล 5 เทศบาลนครสุราษฎร์ธานี"
+    },
+    {
+        "District": "เกาะพะงัน",
+        "SubDistrict": "เกาะพะงัน",
+        "School": "เทศบาลตำบลเกาะพะงัน สกูล เอี่ยมอุปถัมภ์)"
+    },
+    {
+        "District": "บ้านนาเดิม",
+        "SubDistrict": "บ้านนา",
+        "School": "เทศบาลตำบลบ้านนา"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "ทุ่งหลวง",
+        "School": "เทศบาลทุ่งหลวง 1 (บ้านโคกมะพร้าว)"
+    },
+    {
+        "District": "บ้านตาขุน",
+        "SubDistrict": "เขาวง",
+        "School": "เทศบาลบ้านตาขุน"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ดอนสัก",
+        "School": "เทศบาลเมืองดอนสัก 1 (วัดท้องอ่าว)"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ท่าข้าม",
+        "School": "เทศบาลเมืองท่าข้าม 1"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ท่าข้าม",
+        "School": "เทศบาลเมืองท่าข้าม 2"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ท่าข้าม",
+        "School": "เทศบาลเมืองท่าข้าม 3"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ท่าข้าม",
+        "School": "เทศบาลเมืองท่าข้าม 4"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "บ้านเสด็จ",
+        "School": "ไทยรัฐวิทยา 22 (ใต้ร่มเย็น)"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ท่าอุแท",
+        "School": "ไทยรัฐวิทยา 88 (บ้านคลองควน)"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "บ่อผุด",
+        "School": "ธัญวรัตม์เลิศวิชญ์"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "ตลาด",
+        "School": "ธิดาแม่พระ"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ท่าข้าม",
+        "School": "ธีราศรมพุนพิน"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "มะขามเตี้ย",
+        "School": "ธีราศรมสุราษฎร์"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "มะเร็ต",
+        "School": "นานาชติวินฟิลด์"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "หน้าเมือง",
+        "School": "นานาชาติกรีนเอเคอร์"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ทุ่งกง",
+        "School": "นานาชาติดาเนียล"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "บ่อผุด",
+        "School": "นานาชาติพีบิสส์"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "มะเร็ต",
+        "School": "นานาชาติละไม"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "บ่อผุด",
+        "School": "นานาชาติสมุย"
+    },
+    {
+        "District": "เกาะพะงัน",
+        "SubDistrict": "บ้านใต้",
+        "School": "นานาชาติสิริปัญญา"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "มะขามเตี้ย",
+        "School": "นานาชาติสุราษฎร์ธานี"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "นาสาร",
+        "School": "นาสาร"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "ขุนทะเล",
+        "School": "นิคมสร้างตนเอง"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "ไทรขึง",
+        "School": "นิคมสร้างตนเองพระราชประสงค์ 1"
+    },
+    {
+        "District": "บ้านนาเดิม",
+        "SubDistrict": "บ้านนา",
+        "School": "บ้นสวยศรี"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ท่าอุแท",
+        "School": "บ้านกงหนิง"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "เขานิพันธ์",
+        "School": "บ้านกลาง"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "คลองพา",
+        "School": "บ้านกลาง"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "เพิ่มพูนทรัพย์",
+        "School": "บ้านกอบแกบ"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ป่าร่อน",
+        "School": "บ้านกำสนประชาสรรค์"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "กรูด",
+        "School": "บ้านกำสนราษฎร์อุทิศ"
+    },
+    {
+        "District": "เกาะพะงัน",
+        "SubDistrict": "เกาะเต่า",
+        "School": "บ้านเกาะเต่า"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ดอนสัก",
+        "School": "บ้านเกาะนกเภา"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "บางสวรรค์",
+        "School": "บ้านเกาะน้อย"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "อ่างทอง",
+        "School": "บ้านเกาะพลวย"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "ประสงค์",
+        "School": "บ้านเกาะมุกด์"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "คลองพา",
+        "School": "บ้านขวัญพัฒน์"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "ทุ่งเตาใหม่",
+        "School": "บ้านขุนราษฎร์"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "เขาตอก",
+        "School": "บ้านเขาตอก"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "ลำพูน",
+        "School": "บ้านเขาน้อย"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "ต้นยวน",
+        "School": "บ้านเขานาใน"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "เขานิพันธ์",
+        "School": "บ้านเขานิพันธ์"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "เขานิพันธ์",
+        "School": "บ้านเขาปูน"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ปากแพรก",
+        "School": "บ้านเขาพระอินทร์"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "บ้านเสด็จ",
+        "School": "บ้านเขารักษ์"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "บ้านเสด็จ",
+        "School": "บ้านเขาสามยอด"
+    },
+    {
+        "District": "ท่าฉาง",
+        "SubDistrict": "ท่าฉาง",
+        "School": "บ้านคชาธาร"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ทุ่งรัง",
+        "School": "บ้านคลองกรูด"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "คลองฉนวน",
+        "School": "บ้านคลองกา"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ปากแพรก",
+        "School": "บ้านคลองคราม"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "เขาตอก",
+        "School": "บ้านคลองจัน"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "คลองชะอุ่น",
+        "School": "บ้านคลองชะอุ่น"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ท่าอุแท",
+        "School": "บ้านคลองนามิตรภาพที่ 201"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "คลองปราบ",
+        "School": "บ้านคลองปราบ"
+    },
+    {
+        "District": "ชัยบุรี",
+        "SubDistrict": "ชัยบุรี",
+        "School": "บ้านคลองพังกลาง"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "คลองพา",
+        "School": "บ้านคลองพา"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "ปากหมาก",
+        "School": "บ้านคลองไม้แดง"
+    },
+    {
+        "District": "บ้านนาเดิม",
+        "SubDistrict": "นาใต้",
+        "School": "บ้านคลองยา"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "ประสงค์",
+        "School": "บ้านคลองรอก"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ลีเล็ด",
+        "School": "บ้านคลองราม"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "พ่วงพรมคร",
+        "School": "บ้านคลองโร"
+    },
+    {
+        "District": "ท่าฉาง",
+        "SubDistrict": "ท่าเคย",
+        "School": "บ้านคลองวัว"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "ประสงค์",
+        "School": "บ้านคลองสงค์"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "คลองสระ",
+        "School": "บ้านคลองสระ"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "บางชนะ",
+        "School": "บ้านคลองสุข"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "ลำพูน",
+        "School": "บ้านคลองหาเหนือ"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "บางสวรรค์",
+        "School": "บ้านคลองโหยน"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "เขานิพันธ์",
+        "School": "บ้านควนกลาง"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "ทุ่งเตาใหม่",
+        "School": "บ้านควนกองเมือง"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "พ่วงพรมคร",
+        "School": "บ้านควนคีรีวงศ์"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ทุ่งรัง",
+        "School": "บ้านควนนิมิต"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "สินปุน",
+        "School": "บ้านควนนิยม"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "พรุพี",
+        "School": "บ้านควนเนียง"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "คลองฉนวน",
+        "School": "บ้านควนปราง"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "ควนศรี",
+        "School": "บ้านควนพรุพี"
+    },
+    {
+        "District": "ชัยบุรี",
+        "SubDistrict": "คลองน้อย",
+        "School": "บ้านควนพัฒนาประชาสรรค์"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "ควนศรี",
+        "School": "บ้านควนมหาชัย"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "สินปุน",
+        "School": "บ้านควนมหาชัย"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "ไทรขึง",
+        "School": "บ้านควนยอ"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "ขุนทะเล",
+        "School": "บ้านควนยูง"
+    },
+    {
+        "District": "ท่าฉาง",
+        "SubDistrict": "เขาถ่าน",
+        "School": "บ้านควนรา"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ช้างซ้าย",
+        "School": "บ้านควนราชา"
+    },
+    {
+        "District": "ชัยบุรี",
+        "SubDistrict": "ไทรทอง",
+        "School": "บ้านควนสระ"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "ไทรขึง",
+        "School": "บ้านควนสว่างวัฒนา"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "พ่วงพรมคร",
+        "School": "บ้านควนสามัคคี"
+    },
+    {
+        "District": "ชัยบุรี",
+        "SubDistrict": "ไทรทอง",
+        "School": "บ้านควนสินชัย"
+    },
+    {
+        "District": "ท่าฉาง",
+        "SubDistrict": "คลองไทร",
+        "School": "บ้านควนสุวรรณ"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "คลองฉนวน",
+        "School": "บ้านควนสูง"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "น้ำพุ",
+        "School": "บ้านควนใหม่"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ปากแพรก",
+        "School": "บ้านคอกช้าง"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "คันธุลี",
+        "School": "บ้านคันธุลี"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ป่าร่อน",
+        "School": "บ้านคีรีรอบ"
+    },
+    {
+        "District": "ท่าฉาง",
+        "SubDistrict": "ปากฉลุย",
+        "School": "บ้านเคี่ยมเพาะ"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "สินปุน",
+        "School": "บ้านโคกมะม่วง"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "ต้นยวน",
+        "School": "บ้านจำปาทอง"
+    },
+    {
+        "District": "เกาะพะงัน",
+        "SubDistrict": "เกาะพะงัน",
+        "School": "บ้านโฉลกหลำ"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "พรุพี",
+        "School": "บ้านช่องช้าง"
+    },
+    {
+        "District": "บ้านตาขุน",
+        "SubDistrict": "เขาวง",
+        "School": "บ้านช่องไม้งาม"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "คลองพา",
+        "School": "บ้านชายท่า"
+    },
+    {
+        "District": "บ้านตาขุน",
+        "SubDistrict": "พรุไทย",
+        "School": "บ้านเชี่ยวขวาน"
+    },
+    {
+        "District": "วิภาวดี",
+        "SubDistrict": "ตะกุกเหนือ",
+        "School": "บ้านเชี่ยวเฟือง"
+    },
+    {
+        "District": "วิภาวดี",
+        "SubDistrict": "ตะกุกใต้",
+        "School": "บ้านเชี่ยวมะปราง"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "บ้านยาง",
+        "School": "บ้านเชี่ยวหมวง"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "ขุนทะเล",
+        "School": "บ้านซอย 10"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "ขุนทะเล",
+        "School": "บ้านซอย 2"
+    },
+    {
+        "District": "บ้านนาเดิม",
+        "SubDistrict": "นาใต้",
+        "School": "บ้านดอนงาม"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "ลิปะน้อย",
+        "School": "บ้านดอนธูป"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "ประสงค์",
+        "School": "บ้านดอนมะกอก"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ท่าทอง",
+        "School": "บ้านดอนสน"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "ท่ากระดาน",
+        "School": "บ้านดอนสุวรรณ"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ปากแพรก",
+        "School": "บ้านดอนเสาธง"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ท่าอุแท",
+        "School": "บ้านดอนหลวง"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "วัง",
+        "School": "บ้านดินก้อง"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ปากแพรก",
+        "School": "บ้านดินแดงสามัคคี"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "ถ้ำสิงขร",
+        "School": "บ้านต้นมะพร้าวมิตรภาพที่ 91"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "คลองชะอุ่น",
+        "School": "บ้านต้นยวน"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "ตะกรบ",
+        "School": "บ้านตะกรบ"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "กะเปา",
+        "School": "บ้านตะเคียนทอง"
+    },
+    {
+        "District": "บ้านตาขุน",
+        "SubDistrict": "พะแสง",
+        "School": "บ้านตาขุน"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "ท่าขนอน",
+        "School": "บ้านโตนยาง"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "ต้นยวน",
+        "School": "บ้านถ้ำผึ้ง"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "ท่าขนอน",
+        "School": "บ้านทรายแก้ว"
+    },
+    {
+        "District": "บ้านนาเดิม",
+        "SubDistrict": "นาใต้",
+        "School": "บ้านทรายทอง"
+    },
+    {
+        "District": "เกาะพะงัน",
+        "SubDistrict": "บ้านใต้",
+        "School": "บ้านท้องนายปาน"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "คลองน้อย",
+        "School": "บ้านทอนหญ้าปล้อง"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ทุ่งกง",
+        "School": "บ้านทับท้อน"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "บ้านเสด็จ",
+        "School": "บ้านทับใหม่"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "ท่าขนอน",
+        "School": "บ้านท่าขนอน"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "ย่านยาว",
+        "School": "บ้านท่าไคร"
+    },
+    {
+        "District": "ท่าฉาง",
+        "SubDistrict": "คลองไทร",
+        "School": "บ้านท่าแซะ"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "คลองพา",
+        "School": "บ้านท่าไท"
+    },
+    {
+        "District": "วิภาวดี",
+        "SubDistrict": "ตะกุกเหนือ",
+        "School": "บ้านท่านหญิงวิภา"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "มะขามเตี้ย",
+        "School": "บ้านท่าเพชร"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ท่าทอง",
+        "School": "บ้านท่าโพธิ์"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "บางมะเดื่อ",
+        "School": "บ้านท่าม่วง"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "พลายวาส",
+        "School": "บ้านท่าเสาเภา"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "ประสงค์",
+        "School": "บ้านท่าใหม่"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "บ้านทำเนียบ",
+        "School": "บ้านทำเนียบ"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "เขาตอก",
+        "School": "บ้านทุ่งจูด"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "ท่าชี",
+        "School": "บ้านทุ่งตำเสา"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "โมถ่าย",
+        "School": "บ้านทุ่งนางเภา"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "ทุ่งเตา",
+        "School": "บ้านทุ่งในไร่"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "สมอทอง",
+        "School": "บ้านทุ่งพลับ"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "พุนพิน",
+        "School": "บ้านทุ่งโพธิ์"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "สมอทอง",
+        "School": "บ้านทุ่งเสียน"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "สินเจริญ",
+        "School": "บ้านทุ่งหญ้าดง"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ท่าข้าม",
+        "School": "บ้านไทรงาม"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "เลม็ด",
+        "School": "บ้านไทรงาม"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "เวียงสระ",
+        "School": "บ้านไทรห้อง"
+    },
+    {
+        "District": "บ้านนาเดิม",
+        "SubDistrict": "บ้านนา",
+        "School": "บ้านธารอารี"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "ปากหมาก",
+        "School": "บ้านนา"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "ท่าชี",
+        "School": "บ้านนาควน"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ท่าสะท้อน",
+        "School": "บ้านนาค้อ"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "ทุ่ง",
+        "School": "บ้านนาแค"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "บ้านส้อง",
+        "School": "บ้านนาชุมเห็ด"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ท่าโรงช้าง",
+        "School": "บ้านนาใหญ่"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ดอนสัก",
+        "School": "บ้านน้ำฉา"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "บ้านทำเนียบ",
+        "School": "บ้านน้ำราด"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "บ้านเสด็จ",
+        "School": "บ้านในปราบราษฎร์ประสงค์"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "บ้านส้อง",
+        "School": "บ้านในไร่"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ตะปาน",
+        "School": "บ้านบนไร่"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ท่าสะท้อน",
+        "School": "บ้านบ่อกรัง"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ทุ่งกง",
+        "School": "บ้านบ่อโฉลก"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "ถ้ำสิงขร",
+        "School": "บ้านบ่อน้ำผุด"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "กรูด",
+        "School": "บ้านบ่อน้ำร้อน"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "บ่อผุด",
+        "School": "บ้านบ่อผุด"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "อิปัน",
+        "School": "บ้านบ่อพระ"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "บ้านทำเนียบ",
+        "School": "บ้านบางขนุน"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "พ่วงพรมคร",
+        "School": "บ้านบางดี"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "ไทรขึง",
+        "School": "บ้านบางน้ำเย็น"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "เคียนซา",
+        "School": "บ้านบางประสามัคคี"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "คลองศก",
+        "School": "บ้านบางปรุ"
+    },
+    {
+        "District": "ชัยบุรี",
+        "SubDistrict": "ไทรทอง",
+        "School": "บ้านบางปาน"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "ย่านยาว",
+        "School": "บ้านบางพระ"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "บ่อผุด",
+        "School": "บ้านบางรักษ์"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "สินเจริญ",
+        "School": "บ้านบางรูป"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "พนม",
+        "School": "บ้านบางสาน"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ท่าทองใหม่",
+        "School": "บ้านบางสำโรง"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "อิปัน",
+        "School": "บ้านบางหยด"
+    },
+    {
+        "District": "ชัยบุรี",
+        "SubDistrict": "คลองน้อย",
+        "School": "บ้านบางหอย"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "คลองชะอุ่น",
+        "School": "บ้านบางหิน"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "สินเจริญ",
+        "School": "บ้านบางเหรียง"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "มะขามเตี้ย",
+        "School": "บ้านบางใหญ่"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "สาคู",
+        "School": "บ้านบางใหญ่"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "อรัญคามวารี",
+        "School": "บ้านบางใหญ่สามัคคี"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "สินเจริญ",
+        "School": "บ้านบางใหญ่สินปุน"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "พลูเถื่อน",
+        "School": "บ้านเบญจา"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "ไทรโสภา",
+        "School": "บ้านประตูพลิก"
+    },
+    {
+        "District": "ชัยบุรี",
+        "SubDistrict": "คลองน้อย",
+        "School": "บ้านปลายคลอง"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ตะปาน",
+        "School": "บ้านปลายคลอง"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "ลำพูน",
+        "School": "บ้านปลายน้ำ"
+    },
+    {
+        "District": "ชัยบุรี",
+        "SubDistrict": "คลองน้อย",
+        "School": "บ้านปลายศอก"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "อิปัน",
+        "School": "บ้านปลายสาย"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "บ่อผุด",
+        "School": "บ้านปลายแหลม"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "พลายวาส",
+        "School": "บ้านปากกะแดะ"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ดอนสัก",
+        "School": "บ้านปากดอนสัก"
+    },
+    {
+        "District": "บ้านนาเดิม",
+        "SubDistrict": "ท่าเรือ",
+        "School": "บ้านปากด่า"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "ท่าขนอน",
+        "School": "บ้านปากโตน"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "กะเปา",
+        "School": "บ้านปากทำเรียง"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "ท่าชนะ",
+        "School": "บ้านปากน้ำท่ากระจาย"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "ทุ่งหลวง",
+        "School": "บ้านปากสาย"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "คลองฉนวน",
+        "School": "บ้านปากหาน"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "บ้านยาง",
+        "School": "บ้านปากหาร"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "ต้นยวน",
+        "School": "บ้านป่าดง"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "พ่วงพรมคร",
+        "School": "บ้านพรหมรังสิต"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "บ้านส้อง",
+        "School": "บ้านพรุแชง"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "ปากหมาก",
+        "School": "บ้านพรุยายชี"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "พังกาญจน์",
+        "School": "บ้านพังกาญจน์"
+    },
+    {
+        "District": "บ้านตาขุน",
+        "SubDistrict": "เขาพัง",
+        "School": "บ้านพัฒนา"
+    },
+    {
+        "District": "บ้านตาขุน",
+        "SubDistrict": "เขาพัง",
+        "School": "บ้านพัฒนา 2"
+    },
+    {
+        "District": "บ้านตาขุน",
+        "SubDistrict": "เขาพัง",
+        "School": "บ้านพิทักษ์"
+    },
+    {
+        "District": "วิภาวดี",
+        "SubDistrict": "ตะกุกใต้",
+        "School": "บ้านโพธิ์พนา"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "บางกุ้ง",
+        "School": "บ้านโพหวาย"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "คลองสระ",
+        "School": "บ้านม่วงลีบ"
+    },
+    {
+        "District": "เกาะพะงัน",
+        "SubDistrict": "เกาะพะงัน",
+        "School": "บ้านมะเดื่อหวาน"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "คลองพา",
+        "School": "บ้านมะม่วงงาม"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ช้างขวา",
+        "School": "บ้านมะม่วงหวาน"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "ย่านยาว",
+        "School": "บ้านมะเลาะ"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "สินปุน",
+        "School": "บ้านเมรัย"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "กรูด",
+        "School": "บ้านแม่แขก"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "กรูด",
+        "School": "บ้านแม่โมกข์"
+    },
+    {
+        "District": "ชัยบุรี",
+        "SubDistrict": "ชัยบุรี",
+        "School": "บ้านยวนปลา"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "บ้านยาง",
+        "School": "บ้านยาง"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "หนองไทร",
+        "School": "บ้านยางงาม"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "อิปัน",
+        "School": "บ้านย่านดินแดง"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "คลองฉนวน",
+        "School": "บ้านยูงงาม"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "ท่าชี",
+        "School": "บ้านยูงงาม"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "อิปัน",
+        "School": "บ้านยูงทอง"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ตะปาน",
+        "School": "บ้านราษฎร์ประดิษฐ์"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "บางงอน",
+        "School": "บ้านราษฎร์ประสานจิต"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "ไทรโสภา",
+        "School": "บ้านราษฎร์พัฒนา"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "พ่วงพรมคร",
+        "School": "บ้านไร่ยาว"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "ทุ่งเตา",
+        "School": "บ้านไร่เหนือ"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "ทุ่งหลวง",
+        "School": "บ้านลานเข้"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "ป่าเว",
+        "School": "บ้านลุ่มชุมแสง"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "พนม",
+        "School": "บ้านลูกเดือน"
+    },
+    {
+        "District": "บ้านตาขุน",
+        "SubDistrict": "เขาวง",
+        "School": "บ้านวังขุม"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ท่าอุแท",
+        "School": "บ้านวังทองสามัคคี"
+    },
+    {
+        "District": "วิภาวดี",
+        "SubDistrict": "ตะกุกใต้",
+        "School": "บ้านวังผักแว่น"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "ย่านยาว",
+        "School": "บ้านวังพลาย"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ทุ่งรัง",
+        "School": "บ้านวังหวาย"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "เพิ่มพูนทรัพย์",
+        "School": "บ้านวังหิน"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "ทุ่งหลวง",
+        "School": "บ้านวังใหญ่"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ไชยคราม",
+        "School": "บ้านศรีชัยคราม"
+    },
+    {
+        "District": "เกาะพะงัน",
+        "SubDistrict": "เกาะพะงัน",
+        "School": "บ้านศรีธนู"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "บางมะเดื่อ",
+        "School": "บ้านศรีปทุมวัลย์"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "ประสงค์",
+        "School": "บ้านศรีพนม"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ท่าอุแท",
+        "School": "บ้านศิลางาม"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "กรูด",
+        "School": "บ้านสหกรณ์"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "บ้านส้อง",
+        "School": "บ้านส้อง"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "บ้านส้อง",
+        "School": "บ้านส้องเหนือ"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "บางกุ้ง",
+        "School": "บ้านสันติสุข"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "สาคู",
+        "School": "บ้านสาคูมิตรภาพที่ 195"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "เวียง",
+        "School": "บ้านสามสัก"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "พ่วงพรมคร",
+        "School": "บ้านสี่แยกคลองศิลา"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "เขาตอก",
+        "School": "บ้านสี่แยกสามัคคี"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "มะขามเตี้ย",
+        "School": "บ้านสุชน"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "คลองชะอุ่น",
+        "School": "บ้านแสนสุข"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "อิปัน",
+        "School": "บ้านไสขรบ"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ช้างซ้าย",
+        "School": "บ้านไสขาม"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "ทุ่งเตาใหม่",
+        "School": "บ้านไสดง"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "ไทรขึง",
+        "School": "บ้านไสตง"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ช้างขวา",
+        "School": "บ้านไสตอ"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "ไทรขึง",
+        "School": "บ้านไสท้อน"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "กรูด",
+        "School": "บ้านไสใน"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "คลองศก",
+        "School": "บ้านหญ้าปล้อง"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ท่าสะท้อน",
+        "School": "บ้านหนองจอก"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "ท่าชนะ",
+        "School": "บ้านหนองปรือ"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "พลายวาส",
+        "School": "บ้านหนองเปล"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "ทุ่ง",
+        "School": "บ้านหนองมน"
+    },
+    {
+        "District": "บ้านนาเดิม",
+        "SubDistrict": "นาใต้",
+        "School": "บ้านหนองเรียน"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "เวียงสระ",
+        "School": "บ้านหนองโสน"
+    },
+    {
+        "District": "บ้านนาเดิม",
+        "SubDistrict": "นาใต้",
+        "School": "บ้านหนองหญ้าปล้อง"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "สมอทอง",
+        "School": "บ้านหนองเหรียง"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "บางสวรรค์",
+        "School": "บ้านหน้าเขา"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "บ้านเสด็จ",
+        "School": "บ้านหน้าเขาใต้ร่มเย็น"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "มะเร็ต",
+        "School": "บ้านหน้าค่าย"
+    },
+    {
+        "District": "ท่าฉาง",
+        "SubDistrict": "ปากฉลุย",
+        "School": "บ้านหน้าซึง"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "บางสวรรค์",
+        "School": "บ้านหมาก"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "ทุ่งเตาใหม่",
+        "School": "บ้านห้วยชัน"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ช้างซ้าย",
+        "School": "บ้านห้วยด่าน"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "ทุ่งเตาใหม่",
+        "School": "บ้านห้วยตอ"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "ปากหมาก",
+        "School": "บ้านห้วยตาหมิง"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ตะปาน",
+        "School": "บ้านห้วยทรายขาว"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "คลองฉนวน",
+        "School": "บ้านห้วยทรายทอง"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "ป่าเว",
+        "School": "บ้านห้วยไผ่"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "ตะกรบ",
+        "School": "บ้านห้วยพุน"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "บ้านส้อง",
+        "School": "บ้านห้วยมะนาว"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "อรัญคามวารี",
+        "School": "บ้านห้วยมุด"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "พรุพี",
+        "School": "บ้านห้วยล่วง"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ช้างขวา",
+        "School": "บ้านห้วยโศก"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ดอนสัก",
+        "School": "บ้านห้วยเสียด"
+    },
+    {
+        "District": "บ้านนาเดิม",
+        "SubDistrict": "บ้านนา",
+        "School": "บ้านห้วยห้าง"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "บางสวรรค์",
+        "School": "บ้านห้วยแห้ง"
+    },
+    {
+        "District": "บ้านนาเดิม",
+        "SubDistrict": "บ้านนา",
+        "School": "บ้านห้วยใหญ่"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "เวียงสระ",
+        "School": "บ้านหัวสะพานมิตรภาพที่ 217"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ช้างซ้าย",
+        "School": "บ้านหัวหมากบน"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ช้างขวา",
+        "School": "บ้านหัวหมากล่าง"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "บ่อผุด",
+        "School": "บ้านหาดงาม"
+    },
+    {
+        "District": "เกาะพะงัน",
+        "SubDistrict": "บ้านใต้",
+        "School": "บ้านหาดริ้น"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "ทุ่งหลวง",
+        "School": "บ้านหานเพชร"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "ท่ากระดาน",
+        "School": "บ้านหินดาน"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "พุมเรียง",
+        "School": "บ้านเหนือน้ำ"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "เพิ่มพูนทรัพย์",
+        "School": "บ้านเหมืองทวด"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "แม่น้ำ",
+        "School": "บ้านแหลมหอย"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "พนม",
+        "School": "บ้านใหญ่"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ปากแพรก",
+        "School": "บ้านใหม่สามัคคี"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "คลองชะอุ่น",
+        "School": "บ้านอรุโณทัย"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "หนองไทร",
+        "School": "บ้านอ่างทอง"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "อ่างทอง",
+        "School": "บ้านอ่างทอง"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "ท่าชนะ",
+        "School": "บ้านอู่ตะเภา"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "สินปุน",
+        "School": "ประชาอุทิศ"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "ตลาดไชยา",
+        "School": "ประถมพุทธนิคม"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "ประสงค์",
+        "School": "ประสงค์วิทยานุสรณ์ (กลางนุรักษ์อุปถัมภ์)"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "เวียงสระ",
+        "School": "ปัญญาทิพย์"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "บางสวรรค์",
+        "School": "ปัญญาประชาอุทิศ"
+    },
+    {
+        "District": "เกาะพะงัน",
+        "SubDistrict": "เกาะพะงัน",
+        "School": "พะงันขอบฟ้า"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "พุมเรียง",
+        "School": "พัฒนศาสน์วิทยา"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "มะลวน",
+        "School": "พันธศึกษา"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "นาสาร",
+        "School": "พุทธยาศรม"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "เวียง",
+        "School": "เพชรผดุงเวียงไชย"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "บ้านส้อง",
+        "School": "มหาราช 2"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "บ้านทำเนียบ",
+        "School": "มหาราชบ้านแสงอรุณ"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "มะขามเตี้ย",
+        "School": "มอ. วิทยานุสรณ์ สุราษฎร์ธานี"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "มะขามเตี้ย",
+        "School": "มอ.วิทยานุสรณ์ สุราษฎร์ธานี"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "พังกาญจน์",
+        "School": "มัธยมเปี่ยมรัก"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "พุมเรียง",
+        "School": "มัธยมพุทธนิคม"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "มะขามเตี้ย",
+        "School": "มานิตานุเคราะห์"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "อรัญคามวารี",
+        "School": "มิตรประชาราษฎร์"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ช้างขวา",
+        "School": "ยุวรัตน์"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "บางกุ้ง",
+        "School": "ยุวศึกษา"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "เคียนซา",
+        "School": "เยาวเรศวิทยา"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "พรุพี",
+        "School": "ราชประชานุเคราะห์ 12"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "ขุนทะเล",
+        "School": "ราชประชานุเคราะห์ 64"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "ตลาด",
+        "School": "เรืองดรุณีวิทยา"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "บางมะเดื่อ",
+        "School": "โรงเรียบ้านบางประชาภิบาล"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "บางกุ้ง",
+        "School": "วมินทร์วิทยา (ฮัวเหมิง)"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ช้างซ้าย",
+        "School": "วัดกงตาก"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "หน้าเมือง",
+        "School": "วัดกลาง"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "มะขามเตี้ย",
+        "School": "วัดกลางใหม่"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "กะแดะ",
+        "School": "วัดกาญจนาราม"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "ประสงค์",
+        "School": "วัดกาฬสินธุ์"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "บางงอน",
+        "School": "วัดเกษมบำรุง"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "กะเปา",
+        "School": "วัดโกศาวาส"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "วัง",
+        "School": "วัดขจรบำรุง"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ทุ่งกง",
+        "School": "วัดเขาแก้ว"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "กรูด",
+        "School": "วัดเขานางเภา"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "ป่าเว",
+        "School": "วัดเขาพนมแบก"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ท่าทอง",
+        "School": "วัดเขาพระนิ่ม"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ศรีวิชัย",
+        "School": "วัดเขาศรีวิชัย"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "คลองสระ",
+        "School": "วัดคงคาล้อม"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "คลองฉนวน",
+        "School": "วัดคลองฉนวน"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "เวียงสระ",
+        "School": "วัดคลองตาล"
+    },
+    {
+        "District": "บ้านนาเดิม",
+        "SubDistrict": "ทรัพย์ทวี",
+        "School": "วัดควนท่าแร่"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "ควนศรี",
+        "School": "วัดควนศรี"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ปากแพรก",
+        "School": "วัดคีรีวง"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "ตลิ่งงาม",
+        "School": "วัดคีรีวงการาม"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "หน้าเมือง",
+        "School": "วัดคุณาราม"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "บางเดือน",
+        "School": "วัดจันทร์ประดิษฐาราม"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "เลม็ด",
+        "School": "วัดจาย (สุทธบุรราษฎร์)"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "อ่างทอง",
+        "School": "วัดแจ้ง"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "ตลาดไชยา",
+        "School": "วัดชยาราม"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ชลคราม",
+        "School": "วัดชลคราม"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "บางไทร",
+        "School": "วัดชลธาร"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "ท่าชนะ",
+        "School": "วัดชัยธาราวาส"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "เคียนซา",
+        "School": "วัดดอนพยอม"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ท่าทอง",
+        "School": "วัดดอนยาง"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "ป่าเว",
+        "School": "วัดเดิมเจ้า"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ท่าข้าม",
+        "School": "วัดตรณาราม"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ลีเล็ด",
+        "School": "วัดตรีธาราราม"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "ทุ่ง",
+        "School": "วัดไตรรัตนากร"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "คลองศก",
+        "School": "วัดถ้ำวราราม"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "ถ้ำสิงขร",
+        "School": "วัดถ้ำสิงขร"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "ท่าชี",
+        "School": "วัดท่าเจริญ"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ท่าข้าม",
+        "School": "วัดท่าตลิ่งชัน"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "บางกุ้ง",
+        "School": "วัดท่าทอง"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ท่าทองใหม่",
+        "School": "วัดท่าไทร (ดิตถานุเคราะห์)"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ท่าโรงช้าง",
+        "School": "วัดทุ่งเซียด"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "ทุ่งหลวง",
+        "School": "วัดทุ่งหลวง"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "ควนสุบรรณ",
+        "School": "วัดไทรโพธิ์งาม"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "เลม็ด",
+        "School": "วัดธรน้ำไหล"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "พลูเถื่อน",
+        "School": "วัดธัญญาราม"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "คลองฉนาก",
+        "School": "วัดนทีคมเขต"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ชลคราม",
+        "School": "วัดนทีวัฒนาราม"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ไชยคราม",
+        "School": "วัดนอก"
+    },
+    {
+        "District": "ท่าฉาง",
+        "SubDistrict": "ท่าเคย",
+        "School": "วัดนันทาราม"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ท่าโรงช้าง",
+        "School": "วัดนาคาวาส"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "ลิปะน้อย",
+        "School": "วัดนาราเจริญสุข"
+    },
+    {
+        "District": "ท่าฉาง",
+        "SubDistrict": "เขาถ่าน",
+        "School": "วัดน้ำพุ"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "น้ำพุ",
+        "School": "วัดน้ำพุ"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "น้ำรอบ",
+        "School": "วัดน้ำรอบ"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "น้ำหัก",
+        "School": "วัดน้ำหัก"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ตะเคียนทอง",
+        "School": "วัดนิกรประสาท"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "บ้านยาง",
+        "School": "วัดนิลาราม"
+    },
+    {
+        "District": "ท่าฉาง",
+        "SubDistrict": "ท่าฉาง",
+        "School": "วัดบ่อมะปริง"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "สินเจริญ",
+        "School": "วัดบางกำยาน"
+    },
+    {
+        "District": "ท่าฉาง",
+        "SubDistrict": "ปากฉลุย",
+        "School": "วัดบางคราม"
+    },
+    {
+        "District": "ท่าฉาง",
+        "SubDistrict": "เขาถ่าน",
+        "School": "วัดบางน้ำจืด"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "บางใบไม้",
+        "School": "วัดบางใบไม้"
+    },
+    {
+        "District": "ท่าฉาง",
+        "SubDistrict": "ท่าเคย",
+        "School": "วัดบางปอ"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ลีเล็ด",
+        "School": "วัดบางพลา"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "ไทรโสภา",
+        "School": "วัดบางพา"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "บางสวรรค์",
+        "School": "วัดบางสวรรค์"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ท่าอุแท",
+        "School": "วัดบ้านใน"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "บ้านส้อง",
+        "School": "วัดบ้านส้อง"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "คลองน้อย",
+        "School": "วัดบุญบันเทิง"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "บ่อผุด",
+        "School": "วัดบุณฑริการาม"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "กรูด",
+        "School": "วัดประชาวงศาราม"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "หน้าเมือง",
+        "School": "วัดประเดิม"
+    },
+    {
+        "District": "ท่าฉาง",
+        "SubDistrict": "เสวียด",
+        "School": "วัดประตูใหญ่"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ท่าทอง",
+        "School": "วัดประสพ"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "บางชนะ",
+        "School": "วัดประสิทธาราม"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ช้างซ้าย",
+        "School": "วัดปากคู"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "พนม",
+        "School": "วัดพนม"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "เวียง",
+        "School": "วัดพระบรมธาตุไชยา"
+    },
+    {
+        "District": "ท่าฉาง",
+        "SubDistrict": "ท่าเคย",
+        "School": "วัดพระพรหม (ช้อยราษฎร์อุปถัมภ์)"
+    },
+    {
+        "District": "บ้านตาขุน",
+        "SubDistrict": "พรุไทย",
+        "School": "วัดพรุศรี"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "พลายวาส",
+        "School": "วัดพ่วง"
+    },
+    {
+        "District": "บ้านตาขุน",
+        "SubDistrict": "พะแสง",
+        "School": "วัดพะแสง"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ช้างขวา",
+        "School": "วัดพุฒ"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "พุมเรียง",
+        "School": "วัดพุมเรียง"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "เคียนซา",
+        "School": "วัดเพ็งประดิษฐาราม"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "พุมเรียง",
+        "School": "วัดโพธาราม (โพธิพิทยากร)"
+    },
+    {
+        "District": "วิภาวดี",
+        "SubDistrict": "ตะกุกใต้",
+        "School": "วัดโพธิ์น้อย"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "บางกุ้ง",
+        "School": "วัดโพธิ์นิมิต"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "แม่น้ำ",
+        "School": "วัดภูเขาทอง"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "เลม็ด",
+        "School": "วัดรัตนาราม (ธรรมรักขิตประชานุกูล)"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "บางงอน",
+        "School": "วัดรัษฎาราม"
+    },
+    {
+        "District": "เกาะพะงัน",
+        "SubDistrict": "เกาะพะงัน",
+        "School": "วัดราษฎร์เจริญ"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ตะปาน",
+        "School": "วัดราษฎร์บำรุง"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ตะเคียนทอง",
+        "School": "วัดวชิรประดิษฐ์"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ป่าร่อน",
+        "School": "วัดวังไทร"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "ปากหมาก",
+        "School": "วัดวิโจนาราม"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "ตะกรบ",
+        "School": "วัดวิชิตธาราราม"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "ทุ่งเตา",
+        "School": "วัดวิเวการาม"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "เวียงสระ",
+        "School": "วัดเวียงสระ"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "สมอทอง",
+        "School": "วัดศรีสุวรรณ"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "วัดประดู่",
+        "School": "วัดสมหวัง"
+    },
+    {
+        "District": "เกาะพะงัน",
+        "SubDistrict": "เกาะพะงัน",
+        "School": "วัดสมัยคงคา"
+    },
+    {
+        "District": "ชัยบุรี",
+        "SubDistrict": "สองแพรก",
+        "School": "วัดสมัยสุวรรณ"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "พุนพิน",
+        "School": "วัดสระพัง"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "บ่อผุด",
+        "School": "วัดสว่างอารมณ์"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "คลองศก",
+        "School": "วัดสองพี่น้อง"
+    },
+    {
+        "District": "ชัยบุรี",
+        "SubDistrict": "ไทรทอง",
+        "School": "วัดสองแพรก"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "คันธุลี",
+        "School": "วัดสังขประดิษฐ์"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "เขาหัวควาย",
+        "School": "วัดสันติคีรีรมย์"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "ตลิ่งงาม",
+        "School": "วัดสันติวราราม"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "ไทรขึง",
+        "School": "วัดสามพัน"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ศรีวิชัย",
+        "School": "วัดสามัคคีธรรมาราม"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ดอนสัก",
+        "School": "วัดสิงขร"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "โมถ่าย",
+        "School": "วัดสุทธาวาส"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "ท่าชนะ",
+        "School": "วัดสุมังคลาราม"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ตะเคียนทอง",
+        "School": "วัดแสงประดิษฐ์"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "ทุ่งหลวง",
+        "School": "วัดโสภณประชาราม"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "หนองไทร",
+        "School": "วัดหนองไทร"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "มะลวน",
+        "School": "วัดห้วยกรวด"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "หัวเตย",
+        "School": "วัดหัวเตย"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "คลองฉนาก",
+        "School": "วัดแหลมทอง"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "มะลวน",
+        "School": "วัดแหลมไผ่"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "อรัญคามวารี",
+        "School": "วัดอรัญคามวารี"
+    },
+    {
+        "District": "วิภาวดี",
+        "SubDistrict": "ตะกุกเหนือ",
+        "School": "วัดอรัญญาราม"
+    },
+    {
+        "District": "ท่าฉาง",
+        "SubDistrict": "คลองไทร",
+        "School": "วัดอัมพาราม"
+    },
+    {
+        "District": "ท่าชนะ",
+        "SubDistrict": "วัง",
+        "School": "วัดอัมพาวาส"
+    },
+    {
+        "District": "บ้านนาเดิม",
+        "SubDistrict": "ท่าเรือ",
+        "School": "วัดอินทการาม"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "กะเปา",
+        "School": "วัดอินทราวาส"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ท่าอุแท",
+        "School": "วัดอุทยาราม"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "เวียงสระ",
+        "School": "เวียงสระ"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "บ้านส้อง",
+        "School": "เวียงสระศึกษา"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ท่าข้าม",
+        "School": "ศรีธรรมราชศึกษา สุราษฎร์ธานี"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "มะขามเตี้ย",
+        "School": "ศิริสาธิต"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "เคียนซา",
+        "School": "ศึกษาประชาคม"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "พ่วงพรมคร",
+        "School": "สมบูรณ์ประชาสรรค์"
+    },
+    {
+        "District": "วิภาวดี",
+        "SubDistrict": "ตะกุกเหนือ",
+        "School": "สหกรณ์นิคม"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "ขุนทะเล",
+        "School": "สอนคนตาบอดภาคใต้"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "มะขามเตี้ย",
+        "School": "สัมพันธศึกษา"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "ขุนทะเล",
+        "School": "สาธิตแห่งมหาวิทยาลัยราชภัฏสุราษฎร์ธานี"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "บ้านส้อง",
+        "School": "สามัคคีอนุสรณ์"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "ตลาดไชยา",
+        "School": "สารภีอุทิศ"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ช้างขวา",
+        "School": "สารสาสน์วิเทศสุราษฎร์ธานี"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "เคียนซา",
+        "School": "สุธรรมเจริญมิตรภพที่ 130"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "สินเจริญ",
+        "School": "หมู่บ้านป่าไม้พระราชประสงค์ 1"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ดอนสัก",
+        "School": "องค์การบริหารส่วนจังหวัดสุราษฎร์ธานี 1 (ดอนสักผดุงวิทย์)"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "ขุนทะเล",
+        "School": "องค์การบริหารส่วนจังหวัดสุราษฎร์ธานี 2 (บ้านดอนเกลี้ยง)"
+    },
+    {
+        "District": "บ้านนาเดิม",
+        "SubDistrict": "บ้านนา",
+        "School": "องค์การบริหารส่วนจังหวัดสุราษฎร์ธานี 3 (บ้านนา)"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "สาคู",
+        "School": "องค์การอุตสาหกรรมป่าไม้ 18"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ปากแพรก",
+        "School": "องค์การอุตสาหกรรมป่าไม้ 9"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "มะลวน",
+        "School": "อนุบาลกองบิน 7"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "พรุพี",
+        "School": "อนุบาลกัญจนา"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "ตลาด",
+        "School": "อนุบาลกุลบุตร"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "กะแดะ",
+        "School": "อนุบาลขวัญชนก"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "บ้านส้อง",
+        "School": "อนุบาลขวัญแม่"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ดอนสัก",
+        "School": "อนุบาลขวัญยืน"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "มะขามเตี้ย",
+        "School": "อนุบาลค่ายวิภาวดีรังสิต"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ปากแพรก",
+        "School": "อนุบาลคิดดี"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "เคียนซา",
+        "School": "อนุบาลงามทอง"
+    },
+    {
+        "District": "วิภาวดี",
+        "SubDistrict": "ตะกุกเหนือ",
+        "School": "อนุบาลชนะพร"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ดอนสัก",
+        "School": "อนุบาลชุลีกร"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "อิปัน",
+        "School": "อนุบาลดวงใจแม่"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "ท่าขนอน",
+        "School": "อนุบาลตรีพัฒน์"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "พรุพี",
+        "School": "อนุบาลเทศบาลตำบลพรุพี"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "เวียงสระ",
+        "School": "อนุบาลเทศบาลตำบลเมืองเวียง"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "อิปัน",
+        "School": "อนุบาลเทศบาลตำบลย่านดินแดง"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ดอนสัก",
+        "School": "อนุบาลเทศบาลเมืองดอนสัก"
+    },
+    {
+        "District": "บ้านนาเดิม",
+        "SubDistrict": "บ้านนา",
+        "School": "อนุบาลนงรัตน์"
+    },
+    {
+        "District": "บ้านนาสาร",
+        "SubDistrict": "นาสาร",
+        "School": "อนุบาลนวพร"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "บ้านส้อง",
+        "School": "อนุบาลบัณฑิต"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "พ่วงพรมคร",
+        "School": "อนุบาลบัณฑิตา"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "มะลวน",
+        "School": "อนุบาลบ้านครู (รุ่งธรรม)"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "คลองสระ",
+        "School": "อนุบาลบ้านคลองสระ"
+    },
+    {
+        "District": "ท่าฉาง",
+        "SubDistrict": "คลองไทร",
+        "School": "อนุบาลบ้านคุณหนู"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "บ้านส้อง",
+        "School": "อนุบาลบ้านเด็ก"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "บ้านเสด็จ",
+        "School": "อนุบาลบ้านน้องเล็ก"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "บางไทร",
+        "School": "อนุบาลบ้านบางไทร"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "กรูด",
+        "School": "อนุบาลบ้านฟ้าใส"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "ขุนทะเล",
+        "School": "อนุบาลบ้านยูงทอง"
+    },
+    {
+        "District": "ชัยบุรี",
+        "SubDistrict": "ชัยบุรี",
+        "School": "อนุบาลปิยะพัฒน์"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "ต้นยวน",
+        "School": "อนุบาลเปี่ยมรัก"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "พ่วงพรมคร",
+        "School": "อนุบาลพฤษชาติ"
+    },
+    {
+        "District": "ไชยา",
+        "SubDistrict": "ตลาดไชยา",
+        "School": "อนุบาลพุทธนิคม"
+    },
+    {
+        "District": "เคียนซา",
+        "SubDistrict": "พ่วงพรมคร",
+        "School": "อนุบาลเพ็ญพักตร์"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "มะเร็ต",
+        "School": "อนุบาลเพลงพิณ"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "บางสวรรค์",
+        "School": "อนุบาลเพียรจรัส"
+    },
+    {
+        "District": "เวียงสระ",
+        "SubDistrict": "บ้านส้อง",
+        "School": "อนุบาลภิญพัฒน์"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "ตลาด",
+        "School": "อนุบาลเมธัส"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ท่าข้าม",
+        "School": "อนุบาลร่วมฤดี"
+    },
+    {
+        "District": "คีรีรัฐนิคม",
+        "SubDistrict": "บ้านยาง",
+        "School": "อนุบาลวริศสา"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "เขาหัวควาย",
+        "School": "อนุบาลวังบอนหอม"
+    },
+    {
+        "District": "ดอนสัก",
+        "SubDistrict": "ดอนสัก",
+        "School": "อนุบาลวัดเขาสุวรรณประดิษฐ์"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "มะขามเตี้ย",
+        "School": "อนุบาลวิจิตรา"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "ขุนทะเล",
+        "School": "อนุบาลศรีสุรัตน์"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "มะขามเตี้ย",
+        "School": "อนุบาลสุราษฎร์ธานี"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "บ่อผุด",
+        "School": "อนุบาลเสริมสุข"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "มะขามเตี้ย",
+        "School": "อนุบาลเสาวลักษณ์"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "ตลาด",
+        "School": "อนุบาลหนูน้อย"
+    },
+    {
+        "District": "พุนพิน",
+        "SubDistrict": "ตะปาน",
+        "School": "อนุบาลองค์การบริหารส่วนตำบลตะปาน"
+    },
+    {
+        "District": "กาญจนดิษฐ์",
+        "SubDistrict": "ช้างขวา",
+        "School": "อนุบาลอุทัยทิพย์"
+    },
+    {
+        "District": "พระแสง",
+        "SubDistrict": "บางสวรรค์",
+        "School": "อุดมมิตรพัฒนา"
+    },
+    {
+        "District": "เมืองสุราษฎร์ธานี",
+        "SubDistrict": "ตลาด",
+        "School": "อุ่นรัก 2 ภาษา"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "แม่น้ำ",
+        "School": "อุ่นรักเกาะสมุย"
+    },
+    {
+        "District": "พนม",
+        "SubDistrict": "คลองชะอุ่น",
+        "School": "อุปถัมภ์วิทยาพนม"
+    },
+    {
+        "District": "เกาะสมุย",
+        "SubDistrict": "บ่อผุด",
+        "School": "ไออุ่น"
+    }
+]
